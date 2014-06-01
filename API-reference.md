@@ -8,7 +8,6 @@ Object | description
 [[Clipboard]] | copy, paste
 [[Window]] | open, resize, getX, getY, move, toggleFullscreen, maximize, minimize, isMaximized
 [[Path]] | application, resource, documents, library, home, temp
-[[Dock]] | badge
 [[Sound]] | play, playSystem
 [[Growl]] | notify
 [[Notice]] | notify
@@ -16,3 +15,9 @@ Object | description
 [[Events]] | wake, sleep, appActivated
 [[Menus]] | addItem, addSeparator, remove, setCallback, setKey, setTitle
 [[User Defaults]] | getUserDefaultsKeys, getMyDefaults, setString, setInteger, setBool, setFloat, getString, getInteger, getBool, getFloat
+
+## MacGap1 Commands deprecated in MacGap2
+
+Object | description
+-------- | --------
+[[Dock]] | badge
