@@ -21,3 +21,6 @@ Object | description
 Object | description
 -------- | --------
 [[Dock]] | badge
+[[Path]] | **Command Removed**: all path commands are now properties of the MacGap object itself
+[[User Defaults]] | Command significantly changed - see API reference for new usage
+[[App]] | **Command Removed**: all commands/properties are now part of the root macgap object. See API Reference for details
