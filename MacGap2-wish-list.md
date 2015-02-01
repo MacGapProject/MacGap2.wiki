@@ -7,4 +7,4 @@ The existing MG2 config.json file would possibly disappear and move into the win
 
 ### iCloud Support
 
-### Multiple && New Windows
+### Multiple && New Application Instances
